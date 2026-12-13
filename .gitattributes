@@ -1,0 +1,7 @@
+*.S linguist-language=Assembly
+*.inc linguist-language=Assembly
+test/*_input.txt -text whitespace=-blank-at-eof
+test/*_output_expected.txt -text whitespace=-blank-at-eof
+*.zip binary
+*.png binary
+*.icns binary

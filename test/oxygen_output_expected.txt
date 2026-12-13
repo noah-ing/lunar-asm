@@ -1,0 +1,39 @@
+CONTROL CALLING LUNAR MODULE. MANUAL CONTROL IS NECESSARY
+YOU MAY RESET FUEL RATE K EACH 10 SECS TO 0 OR ANY VALUE
+BETWEEN 8 & 200 LBS/SEC. YOU'VE 16000 LBS FUEL. ESTIMATED
+FREE FALL IMPACT TIME-120 SECS. CAPSULE WEIGHT-32500 LBS
+
+
+FIRST RADAR CHECK COMING UP
+
+
+COMMENCE LANDING PROCEDURE
+TIME,SECS   ALTITUDE,MILES+FEET   VELOCITY,MPH   FUEL,LBS   FUEL RATE
+      0             120      0        3600.00     16000.0      K=:0
+     10             109   5016        3636.00     16000.0      K=:0
+     20              99   4224        3672.00     16000.0      K=:0
+     30              89   2904        3708.00     16000.0      K=:0
+     40              79   1056        3744.00     16000.0      K=:0
+     50              68   3960        3780.00     16000.0      K=:175
+     60              58   3662        3457.33     14250.0      K=:0
+     70              49    210        3493.33     14250.0      K=:175
+     80              39   4268        3149.64     12500.0      K=:0
+     90              31     49        3185.64     12500.0      K=:185
+    100              22   3681        2794.49     10650.0      K=:185
+    110              15   2705        2373.18      8800.0      K=:195
+    120               9   3075        1889.43      6850.0      K=:175
+    130               4   5153        1420.62      5100.0      K=:185
+    140               1   4085         876.40      3250.0      K=:185
+    150               0    844         275.07      1400.0      K=:185
+ON THE MOON AT   153.63 SECS
+IMPACT VELOCITY OF    40.04 M.P.H.
+FUEL LEFT:   727.55 LBS
+CRASH LANDING-YOU'VE 5 HRS OXYGEN
+
+
+
+TRY AGAIN?
+(ANS. YES OR NO):NO
+CONTROL OUT
+
+
